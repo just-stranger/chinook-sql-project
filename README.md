@@ -1,9 +1,5 @@
 # Chinook SQL Data Analysis Project
 
-## Project URL
-
-This project is part of the SQL in Data Science – Querying SQL with Python challenge from roadmap.sh.
-
 ## Project Overview
 
 This project explores the Chinook sample database, which represents a digital music store.
@@ -84,6 +80,10 @@ python -m notebook
 ```
 
 Open `Chinook_SQL_Project.ipynb` to explore the analysis.
+
+## Project URL
+
+This project is part of the [Querying SQL with Python](https://roadmap.sh/projects/querying-sql-python) challenge from roadmap.sh.
 
 ## Author
 
