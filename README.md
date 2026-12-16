@@ -45,11 +45,11 @@ chinook-sql-project/
 
 ## Key Findings
 
-Add your actual findings from the notebook here:
+Results from running the notebook's SQL queries against `Chinook_Sqlite.sqlite`:
 
-- **Best-selling tracks:** [Insert your results]
-- **Highest-revenue country:** [Insert your result]
-- **Top-performing employee:** [Insert your result]
+- **Best-selling tracks:** The top 10 tracks are tied at 2 units sold each (based on `SUM(InvoiceLine.Quantity)`): "A Cor Do Sol" (Track 298), "A Melhor Forma" (2792), "A Novidade (Live)" (1099), "Abraham, Martin And John" (1785), "Aces High" (1344), "All Along The Watchtower" (2991), "Amor De Muito" (264), "Ando Meio Desligado" (530), "As Rosas Não Falam (Beth Carvalho)" (671), and "Azul" (871).
+- **Highest-revenue country:** USA — $523.06 total revenue (91 invoices).
+- **Top-performing employee:** Jane Peacock (Sales Support Agent) — $833.04 total revenue (146 invoices, 21 customers).
 
 ## Installation and Usage
 
